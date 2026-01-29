@@ -1,0 +1,9 @@
+sentence-transformers
+scikit-learn
+gradio
+faiss-cpu
+numpy
+rank_bm25
+openai
+PyPDF2
+python-dotenv
